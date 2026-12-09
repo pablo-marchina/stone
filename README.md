@@ -1,3 +1,15 @@
+# TAPI — Evidence-Driven Content Intelligence
+
+Applied research and engineering project developed in the Stone × Inteli Academy context, investigating content characteristics associated with engagement and supporting evidence-grounded editorial recommendations and editable creative workflows.
+
+**Engineering focus:** governed acquisition, multimodal processing (OCR/ASR/VLM), evidence retrieval, analysis, controlled agent workflows and creative rendering.
+
+**Status:** the repository describes partial technical evidence and a local demonstration; it is not independently scientifically validated or production-homologated. Observational associations do not establish causality.
+
+**Technical reading:** [architecture](docs/architecture/README.md) · [unified architecture](docs/base_atemporal/07_Arquitetura_Unificada_Atemporal.md).
+
+---
+
 # TAPI Stone | Inteligência de conteúdo para pequenos negócios
 
 **Stone × Inteli Academy** — Pesquisa aplicada, inteligência editorial e criação de conteúdo orientada por evidências.
