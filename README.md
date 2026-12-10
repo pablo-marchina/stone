@@ -8,6 +8,28 @@ Applied research and engineering project developed in the Stone × Inteli Academ
 
 **Technical reading:** [architecture](docs/architecture/README.md) · [unified architecture](docs/base_atemporal/07_Arquitetura_Unificada_Atemporal.md).
 
+## Inspect the evidence-to-creative workflow
+
+```mermaid
+flowchart LR
+ A[Authorized assets and provenance] --> B[OCR / ASR / visual candidates]
+ B --> C[Evidence retrieval and editorial rubric]
+ C --> D[Local recommendation and creative proposal]
+ D --> E[Versioned creative studio and export]
+```
+
+The diagram describes the documented conceptual flow, not a production deployment. The research rubric contains 20 fields and the comparison uses high-engagement versus remaining content; association is not causation.
+
+| Evidence area | Source |
+| --- | --- |
+| Multimodal processing | [Demo evidence](docs/122_DEMO_MULTIMODAL_EVIDENCE_2026-11-23.md) |
+| Retrieval and carousel | [Recorded engineering results](docs/120_DEMO_RETRIEVAL_CAROUSEL_RESULTS_2026-11-23.md) |
+| Video rendering | [Local rendering record](docs/121_DEMO_VIDEO_RENDER_2026-11-23.md) |
+| Persistent workspace | [Workspace evidence](docs/126_DEMO_PERSISTENT_WORKSPACE_2026-11-24.md) |
+
+[Technical case study](https://pablo-marchina.github.io/case-studies.html#stone). See the original README for local execution and the exact boundaries of the demonstration.
+
+
 ---
 
 # TAPI Stone | Inteligência de conteúdo para pequenos negócios
